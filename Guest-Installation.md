@@ -55,15 +55,15 @@ located in the same folder.
 
 The following steps are included in the **install.bat** and are only mentioned for transparency.
 >
->    The first is Python 2.7 and can be downloaded [here](https://www.python.org/ftp/python/2.7.17/python-2.7.17.amd64.msi) in case it is missing.
+>    The first is Python 3 and can be downloaded [here](https://www.python.org/ftp/python/3.9.7/python-3.9.7-amd64.exe) in case it is missing.
 >
 >    If you need to install pip in case the automatic installation skips it, download the get-pip.py script [here](https://bootstrap.pypa.io/get-pip.py)
 >    and run the following command in your command line:
 >
 >        C:\Users\user\ForTrace\Downloads> python get-pip.py
 >
->    The second msi file ist the Visual C++ Compiler for Python 2.7. The compiler can be downloaded directly from
->    Microsoft's web [presence](https://download.microsoft.com/download/7/9/6/796EF2E4-801B-4FC4-AB28-B59FBF6D907B/VCForPython27.msi).
+>    The second msi file ist the Visual C++ Compiler for Python. The compiler can be downloaded directly from
+>    Microsoft's web [presence](https://go.microsoft.com/fwlink/?LinkId=691126).
 >
 >    After all of the presetup is done, ForTrace is installed using the following command:
 >
