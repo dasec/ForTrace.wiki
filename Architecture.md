@@ -1,4 +1,4 @@
-# Architecture of Fortrace
+# Architecture of ForTrace
 **NOTE** This page is under construction.
 
 In this part we shed some light on the architecture of ForTrace. We will explain which tools are used by the
