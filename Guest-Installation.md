@@ -43,6 +43,9 @@ reason the auto login does not work with your Windows 10 guest component,
 [this link](https://support.microsoft.com/en-us/help/324737/how-to-turn-on-automatic-logon-in-windows) should guide you
 through the process of (re-)enabling auto login.
 
+### Windows 11
+We are currently in the process of testing and adapting ForTrace to run on Windows 11. The installation instructions provided here can currently be used for Windows 11 as well, with minor differences. An installation script called **win11install.sh** as well as other necessary adaptations will be provided with the next update. 
+
 ### Windows installation - automated
 
 While most of the installation of the Windows guest can be automated, a few steps have to be done manually.
@@ -95,7 +98,7 @@ the [repository](https://github.com/dasec/ForTrace) and the folder to your deskt
 
 Next, you will need to download and install a few prerequisites before being able to install python packages and ForTrace itself.
 
-The first is Python 2.7 and can be found [here](https://www.python.org/ftp/python/2.7.17/python-2.7.17.amd64.msi).
+The first is Python 3 and can be downloaded [here](https://www.python.org/ftp/python/3.9.7/python-3.9.7-amd64.exe)
 During installation, make sure Python is added to PATH and pip is installed alongside Python.
 These options should be turned on by default. If needed, both options can be performed after the actual installation.
 
@@ -107,9 +110,9 @@ and run the following command in your command line:
     C:\Users\user\fortrace\Downloads> python get-pip.py
 
 
-Furthermore, you will need to install the Visual C++ Compiler for Python 2.7. The compiler can be downloaded directly
+Furthermore, you will need to install the Visual C++ Compiler for Python. The compiler can be downloaded directly
 from
-Microsoft's web [presence](https://download.microsoft.com/download/7/9/6/796EF2E4-801B-4FC4-AB28-B59FBF6D907B/VCForPython27.msi).
+Microsoft's web [presence](https://go.microsoft.com/fwlink/?LinkId=691126).
 
 Next, you will want to install all applications used to generate traffic. Both Firefox and Thunderbird are the default
 mail and browsing applications used by ForTrace. Finally, you will need to install the required python modules. If you have
@@ -149,7 +152,7 @@ The only thing left to do to make this Windows guest template operational is to 
 The first step in creating your virtual Ubuntu guest is creating the virtual machine. To do this, you will need to
 obtain a Ubuntu image. We recommend downloading an ISO-file from an official source.
 
-Although we recommend Ubuntu 19.10, you can use other versions as well - the installation process *should* remain
+Although we recommend Ubuntu 22.04, you can use other versions as well - the installation process *should* remain
 the same.
 
 Next, you need to set up the virtual machine.
@@ -211,7 +214,7 @@ This will install Python and then run the **pre_setup.py** with the **vm** param
 necessary python modules. You can also start this script by hand if you choose to do so, although it would
 require a manual installation of Python beforehand.
 
-    $ sudo python pre_setup.py vm
+    $ sudo python3 pre_setup.py vm
 
 This script also creates the **~/.config/autostart** folder and places the script **agent.desktop** inside. This script
 ensures that **guestAgent.py** from the **guest_tools** folder is called on system boot to facilitate communication
@@ -220,7 +223,7 @@ between guest and host.
 After installing all necessary Python modules, you just have to install ForTrace to complete the installation process. To do
 so, navigate into the main directory you copied to your desktop and run the following:
 
-    $ python setup.py install --user
+    $ python3 setup.py install --user
 
 
 ### Ubuntu installation - manual
@@ -234,32 +237,34 @@ mail and browsing applications used by ForTrace.
 After ForTrace has been downloaded and your traffic generating application have been installed, you need to install a few
 packages and Python modules. First, install the Python and Python-Pip packages.
 
-    $ sudo apt install python
-    $ sudo apt install python-pip
+    $ sudo apt install python3
+    $ sudo apt install python3-pip
 
-Make sure the default Python version is a variation of 2.7
+Make sure the default Python version is a variation of 3.x
 
-    $ python -V
+    $ python3 -V
 
 Next, you will need to install the required Python modules. Simply use the **pip install -U** commands listed below.
 
-    $ pip install -U pywinauto==0.6.0
-    $ pip install -U pywin32
-    $ pip install -U setuptools
-    $ pip install -U selenium
-    $ pip install -U marionette_driver
-    $ pip install -U netifaces
-    $ pip install -U psutil
-    $ pip install -U netaddr
-    $ pip install -U enum34
-    $ pip install -U protobuf==2.5.0
-    $ pip install -U mozprofile
-    $ pip install -U mozrunner
+    $ pip3 install -U pywinauto==0.6.0
+    $ pip3 install -U pywin32
+    $ pip3 install -U setuptools
+    $ pip3 install -U selenium
+    $ pip3 install -U marionette_driver
+    $ pip3 install -U netifaces
+    $ pip3 install -U psutil
+    $ pip3 install -U netaddr
+    $ pip3 install -U enum34
+    $ pip3 install -U protobuf==2.5.0
+    $ pip3 install -U mozprofile
+    $ pip3 install -U mozrunner
 
 It is possible, that **netifaces** will require you to install **python-dev**:
 
-    $ sudo apt install python-dev
-    $ pip install -U netiface
+    $ sudo apt install python3-dev
+    $ pip3 install -U netiface
+
+**Note** - This following section concering ldtp has not been manually tested for our current approach and is obsolete, especially since most of the packages are no longer available. A replacement is currently in development and will be added with the next update.
 
 Additionally, Linux requires an additional package called **LDTP** as well as an enabled accessibility feature in Gnome
 to control and manage window actions:
@@ -291,7 +296,7 @@ different name), copy and then paste the following text in it:
 The last step of your presetup will be to install ForTrace. Navigate into the main directory you copied to your desktop
 and run:
 
-    $ python setup.py install --user
+    $ python3 setup.py install --user
 
 
 ### Connecting the guest machines to the NFS server
