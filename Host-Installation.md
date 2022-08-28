@@ -50,7 +50,7 @@ This then runs the **pre_setup.py** with the  **host** parameter to start instal
 necessary packages and python modules. You can also start this script by hand if you choose to do so, although it would
 require a manual installation of Python beforehand.
 
-    $ sudo python pre_setup.py host
+    $ sudo python3 pre_setup.py host
 
 After installing all packages and python modules, the script sets up permissions for the
 appropriate user to create clones of the virtual guest environments by creating the libvirtd group and adding
@@ -65,7 +65,7 @@ and remove the necessity for this backing folder.
 
 Lastly, ForTrace needs to be installed. Navigate into the folder and then run:
 
-    $ python setup.py install --user
+    $ python3 setup.py install --user
 
 ## Installation Host -- manual
 
@@ -100,12 +100,12 @@ ForTrace is currently designed to run using either Python 2 or Python 3, however
 
 You can check your python version:
 
-    $ python -V
+    $ python3 -V
 
 Next, you need to install the required packages.
 
-    $ sudo apt install python-pip
-    $ sudo apt install python-libvirt
+    $ sudo apt install python3-pip
+    $ sudo apt install python3-libvirt
     $ sudo apt install qemu-kvm
     $ sudo apt install libvirt-bin
     $ sudo apt install libvirt-dev
@@ -118,16 +118,16 @@ The required packages can also be found in **/install_tools/packet_requirements.
 
 In a similar manner, all necessary python packages need to be installed.
 
-    $ pip install -U pywinauto
-    $ pip install -U pywin32
-    $ pip install -U setuptools
-    $ pip install -U selenium
-    $ pip install -U marionette_driver
-    $ pip install -U netifaces
-    $ pip install -U psutil
-    $ pip install -U netaddr
-    $ pip install -U enum34
-    $ pip install -U protobuf==2.5.0
+    $ pip3 install -U pywinauto
+    $ pip3 install -U pywin32
+    $ pip3 install -U setuptools
+    $ pip3 install -U selenium
+    $ pip3 install -U marionette_driver
+    $ pip3 install -U netifaces
+    $ pip3 install -U psutil
+    $ pip3 install -U netaddr
+    $ pip3 install -U enum34
+    $ pip3 install -U protobuf==2.5.0
 
 These packages can also be located under **/install_tools/PIP_requirements.txt**.
 
@@ -205,7 +205,7 @@ Similarly to the pools, you can check your created networks:
 
 Lastly, ForTrace needs to be installed. Navigate into the folder and then run:
 
-    $ python setup.py install --user
+    $ python3 setup.py install --user
 
 
 ## Template Rights Management
