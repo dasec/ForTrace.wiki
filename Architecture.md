@@ -1,5 +1,5 @@
 # Architecture of ForTrace
-**NOTE** This page is under construction.
+**NOTE** This page is under construction and will reflect recent additions to the ForTrace framework.
 
 In this part we shed some light on the architecture of ForTrace. We will explain which tools are used by the
 framework, for example how virtualization is achieved, how  it generates traffic, etc. However most importantly we will
