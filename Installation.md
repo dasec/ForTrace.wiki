@@ -34,7 +34,7 @@ to read the [config file page](https://github.com/dasec/ForTrace/wiki/Installati
 
 Here we will describe how to install the host part of ForTrace on a physical machine.
 
-For this **Ubuntu 19.10** is the recommended OS. Other Ubuntu distributions will work as well, but the automatic setup
+**Ubuntu 22.04** is the recommended OS. Other Ubuntu distributions, especially older distributions will work as well, but the automatic setup
 script might need some alterations depending on your distribution.
 
 In-depth instructions can be found [here](https://github.com/dasec/ForTrace/wiki/Host-Installation).
@@ -59,6 +59,8 @@ follow the simple steps in the list below.
 In-depth instructions can be found [here](https://github.com/dasec/ForTrace/wiki/Guest-Installation).
 
 ### Linux
+
+**The install script is still be named after Ubuntu 19.10, but is also compatible with other versions of Ubuntu.**
 
 Setup the virtual machine and install Ubuntu like you normally would (or use our prepared script
 **ubuntu19.10.sh** in **install_tools**). After that
@@ -86,5 +88,5 @@ Instructions can be found [here](https://github.com/dasec/ForTrace/wiki/Service-
 After the successful installation of the ForTrace framework you should test that everything works as expected.
 Run *python examples/testrun2.py firefox thunderbird veracrypt*. This calls a testing script that tests all functions of
 the applications provided as parameters. If this script runs without errors all applications and prerequisites are
-installed correctly. The next step will be implementing your own scenarios or using the generator.
+installed correctly. The next step will be implementing your own scenarios or using the generator. Additional module tests can be found in *examples/ModuleTests*.
 
