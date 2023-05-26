@@ -16,7 +16,7 @@ The following needs to be done to use this module:
     - create a new folder /contrib/windows utils and copy the executable of the tools SDelete (sdelete64.exe) and PSExec
         (PsExec64.exe) to it (can be downloaded for free on official Microsoft websites)
 
-More information can be found in **examples/Thesis_Windows/HowTo.txt
+More information can be found in **examples/Thesis_Windows/HowTo.txt**
 
 ## Content
 
