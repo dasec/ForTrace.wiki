@@ -8,6 +8,14 @@ Once you have finished the installation process, visit [the first run section](h
 
 It is recommended to install the service VM before you install the guest components.
 
+**Note:** The user management module requires additional installations for some functions that are not automated in the current installation scripts.
+The following needs to be done to use this module:
+    - Set up fortrace according to the installation guide found in the documentation
+    - create new folder /contrib/veracrypt and copy the veracrypt files of a portable version to it
+    - create a new folder /contrib/windows utils and copy the executable of the tools SDelete (sdelete64.exe) and PSExec
+        (PsExec64.exe) to it (can be downloaded for free on official Microsoft websites)
+More information can be found in **examples/Thesis_Windows/HowTo.txt
+
 ## Content
 
 1. [Configuration of install paths and values](https://github.com/dasec/ForTrace/wiki/Installation#Configuration-of-install-paths-and-values)
